@@ -1,0 +1,32 @@
+{
+  "name": "qbo-bulkflow",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Standalone QuickBooks Online sandbox dataset loader",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node nimbusstack/start.mjs",
+    "status": "node nimbusstack/start.mjs --status",
+    "basic": "node nimbusstack/start.mjs --basic",
+    "auth": "node nimbusstack/qbo-auth.mjs",
+    "disconnect": "node nimbusstack/qbo-revoke.mjs",
+    "cleanup": "node nimbusstack/qbo-cleanup.mjs",
+    "check": "node nimbusstack/full-load/reconcile-preflight.mjs",
+    "validate": "node nimbusstack/full-load/validate-dataset.mjs",
+    "preferences": "node nimbusstack/full-load/check-preferences.mjs",
+    "probe-currency": "node nimbusstack/full-load/probe-currency.mjs",
+    "check-existing": "node nimbusstack/full-load/check-existing.mjs",
+    "counts": "node nimbusstack/full-load/snapshot-counts.mjs",
+    "worklist": "node nimbusstack/full-load/build-worklist.mjs",
+    "dry-run": "node nimbusstack/full-load/run-load.mjs --dry-run",
+    "load": "node nimbusstack/full-load/run-load.mjs",
+    "reconcile": "node nimbusstack/full-load/reconcile-postload.mjs",
+    "repair-rates": "node nimbusstack/full-load/repair-exchange-rates.mjs",
+    "shift-dates": "node nimbusstack/full-load/shift-dataset-dates.mjs",
+    "build-starter": "node nimbusstack/full-load/build-starter-dataset.mjs",
+    "test": "node --test"
+  }
+}
