@@ -292,3 +292,7 @@ the Basic path runs this one. Neither deletes QBO records. Keep state you still 
 - [Load recovery](docs/LOAD_RECOVERY.md) — failed loads, retries, and state management
 
 Keep credentials, ID maps, and generated reports out of version control.
+
+## License
+
+[MIT](LICENSE)
